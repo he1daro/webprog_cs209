@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="images (1).jpg">
+    <style>
+        footer {
+            color: #64748b;
+        }
+    </style>
+    <title>Резюме</title>
+</head>
+<body>
+    <div class = "resume">
+    <header id="resume-header">
+        <h1>Резюме</h1>
+        <button id="theme-toggle">🌙 Нічна тема</button>
+        <h2>Ілля Пенцак</h2>
+        <p><strong>Молодший спеціаліст з кібербезпеки зі знаннями Python, C#</strong></p>
+        <p><strong></strong></p>
+        <ul class="contacts">
+            <li>Вік: 18 р.</li>
+            <li>Місто: Львів</li>
+            <li>тел. <a href="tel:+380674803168">(067) 480-31-68</a></li>
+            <li>e-mail: <a href="mailto:illia.pentsak.kb.2025@lpnu.ua">illia.pentsak.kb.2025@lpnu.ua</a></li>
+        </ul>
+    </header>
+    <main>
+        <section>
+            <h3>Досвід роботи</h3>
+            <p>Комерційного досвіду немає. Відвідував форуми та лекції працівників IT: Andre Melancia, Дейнека О.Р.</p>
+        </section>
+        <div class="sections-row">
+        <section class="education">
+            <h3>Освіта</h3>
+            <p class="period">2025 – дотепер</p>
+                <h4>Національний університет «Львівська політехніка»</h4>
+                <p>
+                    Інститут комп’ютерних технологій,
+                    автоматики та метрології.
+                </p>
+                <p>
+                    <strong>Спеціальність:</strong>
+                    Кібербезпека та захист інформації.
+                </p>
+                <p><strong>Освітній ступінь:</strong> Бакалавр.</p>
+
+                <h3>Додаткова освіта</h3>
+                <p class="period">2025–2026 рр.</p>
+                <p>Курси англійської мови.</p>
+        </section>  
+        <section>
+            <h3>Знання ПК та навички:</h3>
+            <ul class="skills-languages">
+                <li>C#</li>
+                <li>Python</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+            <p id = "section-p">Базові знання зі забезпечення інформаційної безпеки систем та мереж.</p>
+            <h3>Іноземні мови:</h3>
+            <p>Англійська мова — рівень В2.</p>
+            <h3>Додаткова інформація:</h3>
+            <ul>
+                <li>Сімейний стан – неодружений, дітей немає</li>
+                <li>Наявність закордонного паспорта</li>
+                <li>Водійські права категорії «В»</li>
+            </ul>
+        </section>
+        </div>
+    </main>
+    <footer>
+        <p style="text-align: center;">Львів 2026</p>
+    </footer>
+    </div>
+    <div id="feedback-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3>Зворотній зв'язок</h3>
+            <form id="contact-form" method="POST" novalidate>
+                <label for="name">Ім'я:</label>
+                <input type="text" id="name" name="name">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+
+                <label for="subject">Предмет:</label>
+                <input type="text" id="subject" name="subject">
+                
+                <label for="topic">Тема:</label>
+                <select id="topic" name="topic">
+                    <option value="">-- Оберіть тему --</option>
+                    <option value="general">Загальне питання</option>
+                    <option value="support">Технічна підтримка</option>
+                    <option value="cooperation">Співпраця</option>
+                </select>
+
+                <label for="message">Повідомлення:</label>
+                <textarea id="message" name="message" rows="4"></textarea>
+
+                <p id="form-status"></p>
+                <button type="submit">Надіслати</button>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
